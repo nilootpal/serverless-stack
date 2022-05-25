@@ -1,5 +1,13 @@
 # @serverless-stack/cli
 
+## 1.2.4
+
+### Patch Changes
+
+- Updated dependencies [[`ba08b788`](https://github.com/serverless-stack/serverless-stack/commit/ba08b7888c7aa2b19e9c3949f033c2b84a198923)]:
+  - @serverless-stack/resources@1.2.4
+  - @serverless-stack/core@1.2.4
+
 ## 1.2.3
 
 ### Patch Changes
